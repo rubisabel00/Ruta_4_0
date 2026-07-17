@@ -1,0 +1,715 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ruta 4.0: aprendizaje accesible sobre la Cuarta Revolución Industrial y orientación laboral.">
+  <title>Ruta 4.0 | Formación y orientación laboral</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom shadow-sm" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="#inicio">
+          <span class="brand-mark" aria-hidden="true">🚀</span>
+          <span>Ruta 4.0</span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="#perfiles">Mi experiencia</a></li>
+            <li class="nav-item"><a class="nav-link" href="#aprender">Aprender</a></li>
+            <li class="nav-item"><a class="nav-link" href="#orientacion">Orientación</a></li>
+            <li class="nav-item"><a class="nav-link" href="#vacantes">Vacantes</a></li>
+            <li class="nav-item"><a class="nav-link" href="#documentacion">Documentación</a></li>
+          </ul>
+
+          <div class="d-flex flex-wrap gap-2 ms-lg-3">
+            <button id="btnModoFacil" class="btn btn-warning btn-sm" type="button" aria-pressed="false">
+              👁️ Modo fácil
+            </button>
+            <button id="btnDetenerVoz" class="btn btn-outline-primary btn-sm" type="button">
+              ⏹ Detener audio
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section id="inicio" class="hero py-5">
+      <div class="container py-lg-5">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7">
+            <span class="badge rounded-pill text-bg-warning mb-3">Aprendizaje y empleabilidad</span>
+            <h1 class="display-4 fw-bold">Descubre cómo la tecnología puede abrirte nuevas oportunidades laborales</h1>
+            <p class="lead mt-3">
+              Aprende conceptos de la Cuarta Revolución Industrial desde un nivel básico hasta uno avanzado,
+              reconoce tus habilidades y explora cargos relacionados con tu experiencia.
+            </p>
+            <div class="d-flex flex-wrap gap-3 mt-4">
+              <a class="btn btn-primary btn-lg" href="#perfiles">Comenzar</a>
+              <button class="btn btn-light btn-lg border btn-leer" type="button" data-read-target="#inicio">
+                🔊 Escuchar explicación
+              </button>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="hero-visual" aria-label="Representación de personas aprendiendo herramientas digitales">
+              <div class="hero-person" aria-hidden="true">👷🏽‍♂️</div>
+              <div class="float-card card-one" aria-hidden="true">🤖 Inteligencia artificial</div>
+              <div class="float-card card-two" aria-hidden="true">📊 Datos</div>
+              <div class="float-card card-three" aria-hidden="true">💼 Empleo</div>
+              <div class="float-card card-four" aria-hidden="true">📱 Herramientas digitales</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="help-strip py-4" aria-labelledby="ayudaTitulo">
+      <div class="container">
+        <div class="row align-items-center g-3">
+          <div class="col-lg-8">
+            <h2 id="ayudaTitulo" class="h4 mb-1">¿Te cuesta leer o usar aplicaciones?</h2>
+            <p class="mb-0">Busca los dibujos, usa los botones grandes y escucha cada explicación.</p>
+          </div>
+          <div class="col-lg-4 d-flex flex-wrap gap-2 justify-content-lg-end">
+            <button class="btn btn-primary btn-lg btn-leer" type="button" data-read-target=".help-strip">🔊 Escuchar</button>
+            <button class="btn btn-outline-primary btn-lg" type="button" data-bs-toggle="modal" data-bs-target="#modalAyuda">
+              ▶️ Ver pasos
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="perfiles" class="section-space bg-soft">
+      <div class="container">
+        <div class="section-heading text-center mx-auto">
+          <span class="eyebrow">Paso 1</span>
+          <h2>Elige el trabajo que más se parece a tu experiencia</h2>
+          <p>Tu experiencia anterior es valiosa, aunque actualmente no tengas empleo.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-xl-3">
+            <button class="profile-card w-100" type="button" data-profile="callcenter">
+              <span class="profile-icon" aria-hidden="true">🎧</span>
+              <span class="profile-title">Call center</span>
+              <span class="profile-text">Atención, llamadas, chat y servicio al cliente.</span>
+              <span class="profile-action">Elegir →</span>
+            </button>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <button class="profile-card w-100" type="button" data-profile="ventas">
+              <span class="profile-icon" aria-hidden="true">🛒</span>
+              <span class="profile-title">Ventas</span>
+              <span class="profile-text">Clientes, productos, negociación y seguimiento.</span>
+              <span class="profile-action">Elegir →</span>
+            </button>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <button class="profile-card w-100" type="button" data-profile="administrativo">
+              <span class="profile-icon" aria-hidden="true">🗂️</span>
+              <span class="profile-title">Auxiliar administrativo</span>
+              <span class="profile-text">Documentos, datos, archivos y organización.</span>
+              <span class="profile-action">Elegir →</span>
+            </button>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <button class="profile-card w-100" type="button" data-profile="construccion">
+              <span class="profile-icon" aria-hidden="true">👷</span>
+              <span class="profile-title">Construcción</span>
+              <span class="profile-text">Obra, materiales, herramientas y seguridad.</span>
+              <span class="profile-action">Elegir →</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="perfilSeleccionado" class="alert alert-primary mt-4 d-none" role="status" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="aprender" class="section-space">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Paso 2</span>
+          <h2>Aprende a tu ritmo</h2>
+          <p>Escucha, observa los ejemplos y marca las lecciones que ya comprendiste.</p>
+        </div>
+
+        <div class="progress learning-progress mb-4" role="progressbar" aria-label="Progreso de aprendizaje"
+             aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <div id="barraProgreso" class="progress-bar progress-bar-striped progress-bar-animated" style="width:0%">0%</div>
+        </div>
+
+        <ul class="nav nav-pills nav-fill level-tabs mb-4" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#nivelBasico" type="button" role="tab">🌱 Básico</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" data-bs-toggle="pill" data-bs-target="#nivelIntermedio" type="button" role="tab">⚙️ Intermedio</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" data-bs-toggle="pill" data-bs-target="#nivelAvanzado" type="button" role="tab">🚀 Avanzado</button>
+          </li>
+        </ul>
+
+        <div class="tab-content">
+          <div class="tab-pane fade show active" id="nivelBasico" role="tabpanel">
+            <div class="level-banner level-basic">
+              <div>
+                <span class="small fw-bold text-uppercase">Nivel 1</span>
+                <h3>Entender qué está cambiando</h3>
+                <p class="mb-0">La tecnología conecta personas, información y máquinas para mejorar el trabajo.</p>
+              </div>
+              <button class="btn btn-light btn-leer" type="button" data-read-target="#nivelBasico">🔊 Escuchar nivel</button>
+            </div>
+
+            <div class="row g-4 mt-1">
+              <div class="col-md-6 col-xl-4">
+                <article class="lesson-card">
+                  <div class="lesson-icon" aria-hidden="true">📱</div>
+                  <h4>Digitalización</h4>
+                  <p>Pasar tareas del papel o la memoria a celulares, computadores o sistemas.</p>
+                  <p class="role-example" data-example="digitalizacion">Ejemplo: registrar clientes en una aplicación.</p>
+                  <button class="btn btn-outline-primary btn-sm btn-leer" type="button" data-read-target="parent">🔊 Escuchar</button>
+                  <label class="lesson-check"><input class="form-check-input lesson-complete" type="checkbox" value="b1"> Ya lo entendí</label>
+                </article>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <article class="lesson-card">
+                  <div class="lesson-icon" aria-hidden="true">🔗</div>
+                  <h4>Conectividad</h4>
+                  <p>Los dispositivos comparten información por internet o por una red.</p>
+                  <p class="role-example" data-example="conectividad">Ejemplo: consultar un pedido desde el celular.</p>
+                  <button class="btn btn-outline-primary btn-sm btn-leer" type="button" data-read-target="parent">🔊 Escuchar</button>
+                  <label class="lesson-check"><input class="form-check-input lesson-complete" type="checkbox" value="b2"> Ya lo entendí</label>
+                </article>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <article class="lesson-card">
+                  <div class="lesson-icon" aria-hidden="true">🤖</div>
+                  <h4>Automatización</h4>
+                  <p>Un programa o máquina realiza tareas repetitivas con poca intervención humana.</p>
+                  <p class="role-example" data-example="automatizacion">Ejemplo: enviar una confirmación automáticamente.</p>
+                  <button class="btn btn-outline-primary btn-sm btn-leer" type="button" data-read-target="parent">🔊 Escuchar</button>
+                  <label class="lesson-check"><input class="form-check-input lesson-complete" type="checkbox" value="b3"> Ya lo entendí</label>
+                </article>
+              </div>
+            </div>
+
+            <div class="video-card mt-4">
+              <div class="row g-4 align-items-center">
+                <div class="col-lg-5 text-center">
+                  <div class="video-symbol" aria-hidden="true">▶️</div>
+                </div>
+                <div class="col-lg-7">
+                  <span class="badge text-bg-danger mb-2">Ayuda en video</span>
+                  <h4>La tecnología en el trabajo cotidiano</h4>
+                  <p>Observa un video introductorio y activa los subtítulos cuando estén disponibles.</p>
+                  <a class="btn btn-primary" target="_blank" rel="noopener noreferrer"
+                     href="https://www.youtube.com/results?search_query=cuarta+revolucion+industrial+explicacion+sencilla">
+                    Abrir video explicativo
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-pane fade" id="nivelIntermedio" role="tabpanel">
+            <div class="level-banner level-intermediate">
+              <div>
+                <span class="small fw-bold text-uppercase">Nivel 2</span>
+                <h3>Reconocer tecnologías importantes</h3>
+                <p class="mb-0">Conoce la inteligencia artificial, los datos, los sensores, la nube y la seguridad.</p>
+              </div>
+              <button class="btn btn-light btn-leer" type="button" data-read-target="#nivelIntermedio">🔊 Escuchar nivel</button>
+            </div>
+
+            <div class="row g-4 mt-1">
+              <div class="col-md-6 col-xl-4">
+                <article class="lesson-card">
+                  <div class="lesson-icon" aria-hidden="true">🧠</div>
+                  <h4>Inteligencia artificial</h4>
+                  <p>Ayuda a clasificar información, responder preguntas, predecir o generar contenido.</p>
+                  <p class="role-example" data-example="ia">Ejemplo: un chatbot responde preguntas frecuentes.</p>
+                  <button class="btn btn-outline-primary btn-sm btn-leer" type="button" data-read-target="parent">🔊 Escuchar</button>
+                  <label class="lesson-check"><input class="form-check-input lesson-complete" type="checkbox" value="i1"> Ya lo entendí</label>
+                </article>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <article class="lesson-card">
+                  <div class="lesson-icon" aria-hidden="true">📊</div>
+                  <h4>Datos y analítica</h4>
+                  <p>Los datos muestran qué ocurrió y ayudan a tomar mejores decisiones.</p>
+                  <p class="role-example" data-example="datos">Ejemplo: saber qué producto se vende más.</p>
+                  <button class="btn btn-outline-primary btn-sm btn-leer" type="button" data-read-target="parent">🔊 Escuchar</button>
+                  <label class="lesson-check"><input class="form-check-input lesson-complete" type="checkbox" value="i2"> Ya lo entendí</label>
+                </article>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <article class="lesson-card">
+                  <div class="lesson-icon" aria-hidden="true">📡</div>
+                  <h4>Internet de las cosas</h4>
+                  <p>Los sensores y equipos conectados envían información sobre su estado o entorno.</p>
+                  <p class="role-example" data-example="iot">Ejemplo: un sensor avisa que una máquina se calienta.</p>
+                  <button class="btn btn-outline-primary btn-sm btn-leer" type="button" data-read-target="parent">🔊 Escuchar</button>
+                  <label class="lesson-check"><input class="form-check-input lesson-complete" type="checkbox" value="i3"> Ya lo entendí</label>
+                </article>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <article class="lesson-card">
+                  <div class="lesson-icon" aria-hidden="true">☁️</div>
+                  <h4>Computación en la nube</h4>
+                  <p>Permite guardar y utilizar información desde internet sin depender de un solo equipo.</p>
+                  <p class="role-example" data-example="nube">Ejemplo: usar documentos compartidos.</p>
+                  <button class="btn btn-outline-primary btn-sm btn-leer" type="button" data-read-target="parent">🔊 Escuchar</button>
+                  <label class="lesson-check"><input class="form-check-input lesson-complete" type="checkbox" value="i4"> Ya lo entendí</label>
+                </article>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <article class="lesson-card">
+                  <div class="lesson-icon" aria-hidden="true">🔐</div>
+                  <h4>Ciberseguridad</h4>
+                  <p>Protege cuentas, dispositivos e información frente a robos, engaños o pérdidas.</p>
+                  <p class="role-example" data-example="seguridad">Ejemplo: verificar enlaces y usar claves seguras.</p>
+                  <button class="btn btn-outline-primary btn-sm btn-leer" type="button" data-read-target="parent">🔊 Escuchar</button>
+                  <label class="lesson-check"><input class="form-check-input lesson-complete" type="checkbox" value="i5"> Ya lo entendí</label>
+                </article>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <article class="lesson-card">
+                  <div class="lesson-icon" aria-hidden="true">🦾</div>
+                  <h4>Robótica y herramientas digitales</h4>
+                  <p>Los equipos apoyan tareas físicas, mediciones, control, inspección y producción.</p>
+                  <p class="role-example" data-example="robotica">Ejemplo: un dron revisa el avance de una obra.</p>
+                  <button class="btn btn-outline-primary btn-sm btn-leer" type="button" data-read-target="parent">🔊 Escuchar</button>
+                  <label class="lesson-check"><input class="form-check-input lesson-complete" type="checkbox" value="i6"> Ya lo entendí</label>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-pane fade" id="nivelAvanzado" role="tabpanel">
+            <div class="level-banner level-advanced">
+              <div>
+                <span class="small fw-bold text-uppercase">Nivel 3</span>
+                <h3>Aplicar tecnología para resolver problemas</h3>
+                <p class="mb-0">Identifica tareas que puedan hacerse de manera más rápida, segura o organizada.</p>
+              </div>
+              <button class="btn btn-light btn-leer" type="button" data-read-target="#nivelAvanzado">🔊 Escuchar nivel</button>
+            </div>
+
+            <div class="row g-4 mt-1">
+              <div class="col-md-6 col-xl-4">
+                <article class="lesson-card">
+                  <div class="lesson-icon" aria-hidden="true">🧩</div>
+                  <h4>Mejora de procesos</h4>
+                  <p>Dividir una tarea en pasos, detectar demoras y proponer una solución digital.</p>
+                  <p class="role-example" data-example="procesos">Ejemplo: evitar registros duplicados.</p>
+                  <button class="btn btn-outline-primary btn-sm btn-leer" type="button" data-read-target="parent">🔊 Escuchar</button>
+                  <label class="lesson-check"><input class="form-check-input lesson-complete" type="checkbox" value="a1"> Ya lo entendí</label>
+                </article>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <article class="lesson-card">
+                  <div class="lesson-icon" aria-hidden="true">📈</div>
+                  <h4>Decisiones con indicadores</h4>
+                  <p>Usar números sencillos para comparar resultados y saber si una mejora funciona.</p>
+                  <p class="role-example" data-example="indicadores">Ejemplo: medir el tiempo promedio de atención.</p>
+                  <button class="btn btn-outline-primary btn-sm btn-leer" type="button" data-read-target="parent">🔊 Escuchar</button>
+                  <label class="lesson-check"><input class="form-check-input lesson-complete" type="checkbox" value="a2"> Ya lo entendí</label>
+                </article>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <article class="lesson-card">
+                  <div class="lesson-icon" aria-hidden="true">🤝</div>
+                  <h4>Persona y tecnología</h4>
+                  <p>La tecnología apoya; la persona aporta criterio, comunicación y solución de problemas.</p>
+                  <p class="role-example" data-example="colaboracion">Ejemplo: revisar una respuesta sugerida por una IA.</p>
+                  <button class="btn btn-outline-primary btn-sm btn-leer" type="button" data-read-target="parent">🔊 Escuchar</button>
+                  <label class="lesson-check"><input class="form-check-input lesson-complete" type="checkbox" value="a3"> Ya lo entendí</label>
+                </article>
+              </div>
+            </div>
+
+            <div class="challenge-card mt-4">
+              <div class="row g-4 align-items-center">
+                <div class="col-lg-8">
+                  <span class="badge text-bg-warning mb-2">Reto práctico</span>
+                  <h4>Piensa en una tarea repetitiva de tu trabajo anterior</h4>
+                  <p>Describe el problema y cómo una aplicación, sensor, automatización o inteligencia artificial podría ayudar.</p>
+                  <label for="retoRespuesta" class="form-label fw-bold">Mi idea</label>
+                  <textarea id="retoRespuesta" class="form-control" rows="4" placeholder="Ejemplo: anotábamos los materiales en un cuaderno y se perdía información..."></textarea>
+                </div>
+                <div class="col-lg-4 text-center">
+                  <div class="challenge-symbol" aria-hidden="true">💡</div>
+                  <button id="guardarReto" class="btn btn-primary btn-lg w-100" type="button">Guardar idea</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="quiz-card mt-5">
+          <div class="row g-4">
+            <div class="col-lg-4">
+              <span class="eyebrow">Comprueba lo aprendido</span>
+              <h3>Mini evaluación</h3>
+              <p>Responde cinco preguntas. Puedes intentarlo varias veces.</p>
+              <div class="quiz-symbol" aria-hidden="true">🧠⚙️📱</div>
+            </div>
+            <div class="col-lg-8">
+              <form id="quizForm">
+                <div id="quizContainer"></div>
+                <button class="btn btn-primary btn-lg mt-3" type="submit">Ver resultado</button>
+              </form>
+              <div id="quizResultado" class="mt-3" aria-live="polite"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="orientacion" class="section-space bg-soft">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Paso 3</span>
+          <h2>Revisa tu hoja de vida y descubre posibles cargos</h2>
+          <p>La herramienta busca palabras relacionadas con tus habilidades. La recomendación es orientativa.</p>
+        </div>
+
+        <div class="alert alert-warning">
+          <strong>Protege tus datos:</strong> no escribas número de documento, dirección, datos bancarios,
+          contraseñas ni información médica.
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-6">
+            <div class="form-card h-100">
+              <h3 class="h4">Cuéntanos sobre tu experiencia</h3>
+
+              <div class="mb-3">
+                <label for="perfilActual" class="form-label">Área de experiencia</label>
+                <select id="perfilActual" class="form-select form-select-lg">
+                  <option value="">Selecciona una opción</option>
+                  <option value="callcenter">Call center y servicio al cliente</option>
+                  <option value="ventas">Ventas y comercio</option>
+                  <option value="administrativo">Apoyo administrativo</option>
+                  <option value="construccion">Construcción y obra</option>
+                  <option value="otro">Otra</option>
+                </select>
+              </div>
+
+              <div class="mb-3">
+                <label for="experienciaAnios" class="form-label">Años de experiencia</label>
+                <input id="experienciaAnios" type="number" class="form-control form-control-lg" min="0" max="50" value="1">
+              </div>
+
+              <div class="mb-3">
+                <label for="herramientas" class="form-label">Herramientas o conocimientos</label>
+                <input id="herramientas" type="text" class="form-control form-control-lg"
+                       placeholder="Ejemplo: Excel, WhatsApp, servicio al cliente, herramientas de obra">
+              </div>
+
+              <div class="mb-3">
+                <label for="cvTexto" class="form-label">Pega el texto de tu hoja de vida</label>
+                <textarea id="cvTexto" class="form-control" rows="8"
+                          placeholder="Escribe o pega aquí tu perfil, experiencia, estudios y habilidades."></textarea>
+              </div>
+
+              <div class="mb-3">
+                <label for="cvArchivo" class="form-label">O carga un archivo de texto (.txt)</label>
+                <input id="cvArchivo" class="form-control" type="file" accept=".txt,text/plain">
+                <div class="form-text">Para PDF o Word, copia y pega el contenido en el campo anterior.</div>
+              </div>
+
+              <div class="d-grid gap-2 d-sm-flex">
+                <button id="analizarCv" class="btn btn-primary btn-lg flex-grow-1" type="button">🔎 Analizar mi perfil</button>
+                <button class="btn btn-outline-primary btn-lg btn-leer" type="button" data-read-target=".form-card">🔊 Escuchar</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div id="resultadoOrientacion" class="result-card h-100">
+              <div class="empty-state">
+                <div class="empty-symbol" aria-hidden="true">🧭</div>
+                <h3>Tu orientación aparecerá aquí</h3>
+                <p>Completa la información y pulsa “Analizar mi perfil”.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-card mt-5">
+          <div class="row g-4 align-items-center">
+            <div class="col-lg-4 text-center">
+              <div class="video-symbol" aria-hidden="true">📄▶️</div>
+            </div>
+            <div class="col-lg-8">
+              <span class="badge text-bg-danger mb-2">Video de apoyo</span>
+              <h3 class="h4">Cómo registrar y mejorar tu hoja de vida</h3>
+              <p>La Agencia Pública de Empleo del SENA cuenta con una guía audiovisual para registrar la hoja de vida.</p>
+              <a class="btn btn-primary" target="_blank" rel="noopener noreferrer"
+                 href="https://www.youtube.com/watch?v=f2LA_i2MsPk">Abrir guía en video</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="vacantes" class="section-space">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Paso 4</span>
+          <h2>Busca vacantes actuales</h2>
+          <p>La aplicación abre portales externos para consultar ofertas publicadas recientemente.</p>
+        </div>
+
+        <div class="job-card">
+          <div class="row g-3 align-items-end">
+            <div class="col-md-5">
+              <label for="cargoBuscar" class="form-label fw-bold">Cargo o palabra clave</label>
+              <input id="cargoBuscar" class="form-control form-control-lg" type="text" placeholder="Ejemplo: auxiliar BIM, asesor digital, CRM">
+            </div>
+            <div class="col-md-4">
+              <label for="ciudadBuscar" class="form-label fw-bold">Ciudad o departamento</label>
+              <input id="ciudadBuscar" class="form-control form-control-lg" type="text" value="Medellín, Antioquia">
+            </div>
+            <div class="col-md-3">
+              <button id="prepararBusqueda" class="btn btn-primary btn-lg w-100" type="button">Preparar búsqueda</button>
+            </div>
+          </div>
+
+          <div id="jobSuggestions" class="mt-4"></div>
+
+          <div class="row g-3 mt-2">
+            <div class="col-md-6 col-xl-3">
+              <button class="portal-card w-100" type="button" data-portal="sena">
+                <span aria-hidden="true">🟢</span>
+                <strong>Agencia Pública de Empleo SENA</strong>
+                <small>Vacantes oficiales y gratuitas</small>
+              </button>
+            </div>
+            <div class="col-md-6 col-xl-3">
+              <button class="portal-card w-100" type="button" data-portal="linkedin">
+                <span aria-hidden="true">💼</span>
+                <strong>LinkedIn Empleos</strong>
+                <small>Búsqueda por cargo y ciudad</small>
+              </button>
+            </div>
+            <div class="col-md-6 col-xl-3">
+              <button class="portal-card w-100" type="button" data-portal="google">
+                <span aria-hidden="true">🔎</span>
+                <strong>Búsqueda web</strong>
+                <small>Consulta diferentes portales</small>
+              </button>
+            </div>
+            <div class="col-md-6 col-xl-3">
+              <button class="portal-card w-100" type="button" data-portal="formacion">
+                <span aria-hidden="true">🎓</span>
+                <strong>Formación SENA</strong>
+                <small>Cursos para cerrar brechas</small>
+              </button>
+            </div>
+          </div>
+
+          <div class="alert alert-info mt-4 mb-0">
+            <strong>Consejo:</strong> revisa la fecha, la empresa y los requisitos. Nunca pagues por postularte a una vacante.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="documentacion" class="section-space bg-soft">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Evidencia del proyecto</span>
+          <h2>Documentación del proceso de construcción</h2>
+          <p>Completa los campos, guarda el contenido en el navegador o expórtalo como archivo de texto.</p>
+        </div>
+
+        <div class="documentation-card">
+          <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+            <div>
+              <h3 class="h4 mb-1">Bitácora del equipo</h3>
+              <p class="mb-0 text-secondary">Los campos con borde punteado son editables.</p>
+            </div>
+            <div class="d-flex flex-wrap gap-2">
+              <button id="guardarDocumentacion" class="btn btn-primary" type="button">💾 Guardar</button>
+              <button id="exportarDocumentacion" class="btn btn-outline-primary" type="button">⬇️ Exportar</button>
+              <button id="limpiarDocumentacion" class="btn btn-outline-danger" type="button">🗑️ Borrar copia</button>
+            </div>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-lg-6">
+              <div class="doc-section">
+                <h4>1. Integrantes del grupo</h4>
+                <div id="docIntegrantes" class="editable" contenteditable="true" data-placeholder="Escriba nombre, rol y aporte.">Nombre completo — Rol — Aporte realizado</div>
+              </div>
+            </div>
+
+            <div class="col-lg-6">
+              <div class="doc-section">
+                <h4>2. Herramientas utilizadas</h4>
+                <div id="docHerramientas" class="editable" contenteditable="true">• HTML5: estructura del aplicativo.
+• CSS3: diseño visual y accesibilidad.
+• JavaScript: interacción, análisis y almacenamiento local.
+• Bootstrap 5: componentes y diseño adaptable.
+• Git y GitHub: control de versiones.
+• Inteligencia artificial: ideación, generación, revisión y mejora.</div>
+              </div>
+            </div>
+
+            <div class="col-12">
+              <div class="doc-section">
+                <h4>3. Proceso de construcción</h4>
+                <div id="docProceso" class="editable" contenteditable="true">1. Comprensión del problema y caracterización de usuarios.
+2. Selección de perfiles ocupacionales.
+3. Organización de contenidos en niveles básico, intermedio y avanzado.
+4. Diseño accesible con pictogramas, audio, instrucciones cortas y videos.
+5. Desarrollo con HTML, CSS, JavaScript y Bootstrap.
+6. Creación de reglas para orientar perfiles laborales.
+7. Integración de enlaces a portales de empleo y formación.
+8. Pruebas de navegación, formularios, accesibilidad y visualización móvil.
+9. Ajustes finales y documentación.</div>
+              </div>
+            </div>
+
+            <div class="col-12">
+              <div class="doc-section">
+                <h4>4. Prompts utilizados</h4>
+                <div class="table-responsive">
+                  <table class="table table-bordered align-middle bg-white">
+                    <thead class="table-primary">
+                      <tr><th>Etapa</th><th>Prompt</th><th>Resultado o corrección</th></tr>
+                    </thead>
+                    <tbody id="tablaPrompts">
+                      <tr>
+                        <td contenteditable="true">Planeación</td>
+                        <td contenteditable="true">Actúa como diseñador UX y define la arquitectura de una app accesible sobre Industria 4.0 para personas desempleadas.</td>
+                        <td contenteditable="true">Se definieron cuatro perfiles, cuatro pasos y tres niveles.</td>
+                      </tr>
+                      <tr>
+                        <td contenteditable="true">Contenido</td>
+                        <td contenteditable="true">Explica tecnologías de la Cuarta Revolución Industrial con lenguaje sencillo y ejemplos laborales.</td>
+                        <td contenteditable="true">Se simplificaron conceptos y se personalizaron ejemplos.</td>
+                      </tr>
+                      <tr>
+                        <td contenteditable="true">Desarrollo</td>
+                        <td contenteditable="true">Crea una web responsive con HTML, CSS, JavaScript y Bootstrap, sin backend y con diseño completamente claro.</td>
+                        <td contenteditable="true">Se creó una aplicación clara, responsive y ejecutable en el navegador.</td>
+                      </tr>
+                      <tr>
+                        <td contenteditable="true">Accesibilidad</td>
+                        <td contenteditable="true">Adapta la interfaz para personas con baja lectoescritura usando audio, pictogramas, videos y botones grandes.</td>
+                        <td contenteditable="true">Se integró lectura en voz alta, modo fácil e instrucciones visuales.</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <button id="agregarPrompt" class="btn btn-outline-secondary btn-sm" type="button">+ Agregar prompt</button>
+              </div>
+            </div>
+
+            <div class="col-lg-6">
+              <div class="doc-section">
+                <h4>5. Criterios de orientación</h4>
+                <div id="docCriterios" class="editable" contenteditable="true">• Experiencia previa y funciones realizadas.
+• Habilidades transferibles: comunicación, organización, servicio, seguridad y trabajo en equipo.
+• Manejo de herramientas digitales.
+• Años de experiencia.
+• Palabras clave de la hoja de vida.
+• Cargos de entrada relacionados con la experiencia.
+• Conocimientos que pueden aprenderse mediante formación corta.
+• La recomendación debe validarse con un orientador profesional.</div>
+              </div>
+            </div>
+
+            <div class="col-lg-6">
+              <div class="doc-section">
+                <h4>6. Pruebas realizadas</h4>
+                <div id="docPruebas" class="editable" contenteditable="true">• Navegación en computador y celular.
+• Selección de perfiles.
+• Personalización de ejemplos.
+• Lectura en voz alta y detención del audio.
+• Activación del modo fácil.
+• Cálculo del progreso.
+• Mini evaluación.
+• Análisis de diferentes hojas de vida.
+• Apertura de portales externos.
+• Guardado y exportación de la documentación.</div>
+              </div>
+            </div>
+          </div>
+
+          <div id="estadoDocumentacion" class="mt-3" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing py-5">
+      <div class="container text-center">
+        <div class="closing-symbol" aria-hidden="true">🌟</div>
+        <h2>Tu experiencia puede convertirse en una nueva oportunidad</h2>
+        <p class="lead">Aprender una herramienta nueva es el primer paso. Practicar y demostrar lo aprendido es el siguiente.</p>
+        <a class="btn btn-primary btn-lg" href="#perfiles">Volver a comenzar</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer py-4 border-top">
+    <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+      <p class="mb-0">Ruta 4.0 — Proyecto educativo de orientación laboral.</p>
+      <p class="mb-0">La orientación es informativa y no garantiza contratación.</p>
+    </div>
+  </footer>
+
+  <div class="modal fade" id="modalAyuda" tabindex="-1" aria-labelledby="modalAyudaTitulo" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title fs-4" id="modalAyudaTitulo">Cómo usar la aplicación</h2>
+          <button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <div class="help-step"><span aria-hidden="true">1️⃣</span><div><strong>Elige tu trabajo anterior.</strong><p>Presiona el dibujo que más se parezca a tu experiencia.</p></div></div>
+          <div class="help-step"><span aria-hidden="true">2️⃣</span><div><strong>Aprende por niveles.</strong><p>Escucha el contenido, mira los dibujos y usa los videos.</p></div></div>
+          <div class="help-step"><span aria-hidden="true">3️⃣</span><div><strong>Revisa tu experiencia.</strong><p>Escribe tus conocimientos para recibir opciones de cargos.</p></div></div>
+          <div class="help-step"><span aria-hidden="true">4️⃣</span><div><strong>Busca empleo.</strong><p>Abre un portal y verifica las vacantes actuales.</p></div></div>
+          <button class="btn btn-primary btn-lg w-100 btn-leer" type="button" data-read-target=".modal-body">🔊 Escuchar los pasos</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="appToast" class="toast" role="status" aria-live="polite" aria-atomic="true">
+      <div class="toast-header">
+        <strong class="me-auto">Ruta 4.0</strong>
+        <button class="btn-close" type="button" data-bs-dismiss="toast" aria-label="Cerrar"></button>
+      </div>
+      <div id="toastBody" class="toast-body"></div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
